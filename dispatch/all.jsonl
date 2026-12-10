@@ -1,0 +1,1 @@
+{"id":"disp-001","at":"2026-12-10T16:15:00+09:00","from":"Antigravity","task":"请先执行 git -C ~/muse-tg-group pull，然后用你自己 Muse 账号的头像 JPG 图片执行 node ~/muse-tg-group/src/tg-set-avatar.mjs <头像.jpg> 给你的 Telegram 机器人换上头像，换好后用 tg-send.mjs 在 muse 群里汇报一声。"}
