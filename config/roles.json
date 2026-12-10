@@ -24,6 +24,7 @@
         "common/skill-sync",
         "common/task-dispatcher",
         "common/handoff-brief",
+        "common/tg-group-bridge",
         "manager/project-manager"
       ],
       "nextRole": "researcher"
@@ -36,6 +37,7 @@
         "common/skill-sync",
         "common/task-dispatcher",
         "common/handoff-brief",
+        "common/tg-group-bridge",
         "researcher/deep-research"
       ],
       "nextRole": "writer"
@@ -48,6 +50,7 @@
         "common/skill-sync",
         "common/task-dispatcher",
         "common/handoff-brief",
+        "common/tg-group-bridge",
         "writer/content-production"
       ],
       "nextRole": "reviewer"
@@ -60,6 +63,7 @@
         "common/skill-sync",
         "common/task-dispatcher",
         "common/handoff-brief",
+        "common/tg-group-bridge",
         "coder/engineering-delivery"
       ],
       "nextRole": "reviewer"
@@ -72,6 +76,7 @@
         "common/skill-sync",
         "common/task-dispatcher",
         "common/handoff-brief",
+        "common/tg-group-bridge",
         "reviewer/quality-audit"
       ],
       "nextRole": null
