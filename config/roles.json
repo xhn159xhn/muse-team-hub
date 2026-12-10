@@ -1,0 +1,80 @@
+{
+  "version": "1.0.0",
+  "repoUrl": "https://github.com/xhn159xhn/muse-team-hub.git",
+  "defaultBranch": "main",
+  "pipelineOrder": [
+    "manager",
+    "researcher",
+    "writer",
+    "coder",
+    "reviewer"
+  ],
+  "statusLabels": {
+    "todo": "status:todo",
+    "doing": "status:doing",
+    "done": "status:done",
+    "blocked": "status:blocked"
+  },
+  "roles": {
+    "manager": {
+      "displayName": "总管号",
+      "label": "role:manager",
+      "description": "负责接收总目标、拆分标准化子任务单、分配给专职账号并完成最终汇总验收。",
+      "skills": [
+        "common/skill-sync",
+        "common/task-dispatcher",
+        "common/handoff-brief",
+        "manager/project-manager"
+      ],
+      "nextRole": "researcher"
+    },
+    "researcher": {
+      "displayName": "调研浓缩号",
+      "label": "role:researcher",
+      "description": "专门消化长网页、长文档和原始资料，输出精炼的结构化调研简报，为下游省下大量输入 Token。",
+      "skills": [
+        "common/skill-sync",
+        "common/task-dispatcher",
+        "common/handoff-brief",
+        "researcher/deep-research"
+      ],
+      "nextRole": "writer"
+    },
+    "writer": {
+      "displayName": "主力创作号",
+      "label": "role:writer",
+      "description": "只接收整理好的调研简报和明确约束，专注高密度成稿与方案产出，不浪费上下文在杂乱搜索上。",
+      "skills": [
+        "common/skill-sync",
+        "common/task-dispatcher",
+        "common/handoff-brief",
+        "writer/content-production"
+      ],
+      "nextRole": "reviewer"
+    },
+    "coder": {
+      "displayName": "工程开发号",
+      "label": "role:coder",
+      "description": "承接脚本、工具、自动化与代码实现任务，完成后自测验证并交付源码与运行说明。",
+      "skills": [
+        "common/skill-sync",
+        "common/task-dispatcher",
+        "common/handoff-brief",
+        "coder/engineering-delivery"
+      ],
+      "nextRole": "reviewer"
+    },
+    "reviewer": {
+      "displayName": "审校质检号",
+      "label": "role:reviewer",
+      "description": "以完全独立的干净上下文审查成稿与代码，核查事实、挑出逻辑漏洞并给出终版定稿建议。",
+      "skills": [
+        "common/skill-sync",
+        "common/task-dispatcher",
+        "common/handoff-brief",
+        "reviewer/quality-audit"
+      ],
+      "nextRole": null
+    }
+  }
+}
